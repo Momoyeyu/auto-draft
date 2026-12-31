@@ -1,0 +1,33 @@
+{
+  "name": "auto-draft",
+  "version": "0.1.0",
+  "description": "面向 AI Agent 的通用文档写作 Skill：10 类技术/产品文档模板、共享写作规则、配图与原型规范及自检脚本，支持 npx 一键安装",
+  "bin": {
+    "auto-draft": "bin/install.mjs"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "README.md",
+    "references/",
+    "scripts/"
+  ],
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skill",
+    "documentation",
+    "technical-writing",
+    "prd",
+    "markdown",
+    "mermaid"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Momoyeyu/auto-draft.git"
+  }
+}
