@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#1b2536"/>
+      <stop offset="1" stop-color="#0a0f18"/>
+    </linearGradient>
+    <linearGradient id="slabFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f5e77"/>
+      <stop offset="1" stop-color="#2f3a4e"/>
+    </linearGradient>
+    <linearGradient id="slabSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#253044"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="inkPool" cx="0.42" cy="0.38" r="0.75">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="0.55" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#04070d"/>
+    </radialGradient>
+    <linearGradient id="strokeFill" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#e2e8f0"/>
+      <stop offset="0.45" stop-color="#f8fafc"/>
+      <stop offset="0.78" stop-color="#c7d2fe"/>
+      <stop offset="1" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <linearGradient id="tailFill" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#334155" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#64748b" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#tile)" stroke="#475569" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- back ink-wisp echo (depth) -->
+  <path d="M48 83 C38 70 41 51 55 39 C66 30 80 26 93 19 C83 30 67 38 57 50 C49 59 48 69 54 79 Z" fill="url(#tailFill)"/>
+
+  <!-- inkstone slab (clear oblique top + solid front lip) -->
+  <path d="M21 79 C20 74 23 69 29 67 L83 55 C91 53 100 56 104 62 L107 71 C109 78 105 86 97 89 L41 103 C31 106 22 101 21 92 Z" fill="url(#slabSide)"/>
+  <path d="M21 79 C20 72 24 66 31 64 L85 52 C93 50 101 54 104 60 L106 67 C108 74 103 81 95 83 L39 96 C30 98 22 93 21 85 Z" fill="url(#slabFace)" stroke="#7c8aa0" stroke-opacity="0.7" stroke-width="1.3"/>
+
+  <!-- grinding channel (2 crisp parallel strokes on right) -->
+  <path d="M79 63 L92 60 M82 68 L95 65" stroke="#1b2536" stroke-opacity="0.75" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- recessed ink pool -->
+  <ellipse cx="58" cy="76.5" rx="24.5" ry="10.6" transform="rotate(-12 58 76.5)" fill="#0f172a" stroke="#8c9bb3" stroke-opacity="0.85" stroke-width="1.4"/>
+  <ellipse cx="58" cy="77" rx="19.8" ry="8.1" transform="rotate(-12 58 77)" fill="url(#inkPool)"/>
+  <path d="M43.5 75.2 C47.5 72.1 58.2 70.6 69.5 73.1" fill="none" stroke="#818cf8" stroke-opacity="0.65" stroke-width="1.9" stroke-linecap="round"/>
+  <ellipse cx="67.5" cy="80.6" rx="4.8" ry="1.1" transform="rotate(-12 67.5 80.6)" fill="#94a3b8" opacity="0.28"/>
+
+  <!-- single sculptural ink stroke rising directly from pool (left swell -> sharp nib) -->
+  <path d="M50.5 79.5
+           C45.5 74.5 45.6 65.4 51.4 56.4
+           C60.3 43.3 76.2 35.7 92.5 25.4
+           L107.6 15.6
+           C101.2 23.9 89.1 34.1 78.2 42.6
+           C66.2 52 59.2 60.9 59.4 68.1
+           C66.2 67.6 71.6 70.6 72.4 75.2
+           C73 78.9 68.6 82.1 62.2 82.2
+           C56.8 82.4 52.7 81.1 50.5 79.5 Z" fill="url(#strokeFill)"/>
+  <!-- hairline inner brush groove (taper) -->
+  <path d="M60.5 65.5 C65.5 54.8 76.6 44.9 92.2 34.4" fill="none" stroke="#0f172a" stroke-opacity="0.26" stroke-width="2" stroke-linecap="round"/>
+  <!-- departing ink drop -->
+  <circle cx="101.2" cy="35.8" r="2" fill="#a5b4fc" opacity="0.9"/>
+
+  <!-- vermilion seal (solid stamp, no cross) -->
+  <g transform="translate(91 90.5) rotate(8)">
+    <rect x="-8" y="-8" width="16" height="16" rx="3.2" fill="#e11d48" stroke="#fecdd3" stroke-opacity="0.35" stroke-width="0.8"/>
+    <rect x="-5.3" y="-5.3" width="10.6" height="10.6" rx="1.4" fill="none" stroke="#fff1f2" stroke-opacity="0.85" stroke-width="1.3"/>
+  </g>
+</svg>
